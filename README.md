@@ -66,7 +66,9 @@ Proposal:
 ```
 Track: Text Adventure / Quiz
 Struct: Question { prompt, answer, points }
-Features: Tracking the score through all questions and showing at the end, Randomizing the order in which the questions are given, Tell the question and answer at the end of the quiz if the user got it wrong.
+Features: Tracking the score through all questions and showing at the end,
+Randomizing the order in which the questions are given,
+Tell the question and answer at the end of the quiz if the user got it wrong.
 ```
 
 ## Starter
