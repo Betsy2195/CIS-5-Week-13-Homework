@@ -12,7 +12,7 @@ Work without a working video link is incomplete.
 
 The video is half the grade. Run both programs, then explain why each helper takes `const &` and what your struct's fields hold.
 
-**Your demo:** _add your link here_
+**Your demo:** https://drive.google.com/file/d/1qwo6XZTSHvpPBvZCOezJKgiQD_O-gXrW/view?usp=sharing
 
 ## What to build
 
@@ -61,12 +61,12 @@ Ada 50.25
 Ben 120.5
 ```
 
-Proposal (Mini Bank example):
+Proposal:
 
 ```
-Track: Mini Bank
-Struct: Account { name, balance }
-Features: list accounts, deposit, withdraw with a balance check
+Track: Text Adventure / Quiz
+Struct: Question { prompt, answer, points }
+Features: Tracking the score through all questions and showing at the end, Randomizing the order in which the questions are given, Tell the question and answer at the end of the quiz if the user got it wrong.
 ```
 
 ## Starter
