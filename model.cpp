@@ -1,20 +1,31 @@
 #include <iostream>
 #include <string>
 
-// Practice 13 · Part 2 — Your Name
+// Practice 13 · Part 2 — Betsy Caudel
 // CIS 5 Week 13 · The struct your final needs
 
-// TODO: rename this struct and its fields to fit your track.
-struct Account {
-  std::string name;
-  double balance;
+using std::string;
+using std::cout;
+using std::endl;
+
+struct Question {
+  string prompt;
+  string answer;
+  int points;
 };
 
-void printAccount(const Account& a) {
-  // TODO: print every field on one line, then "\n"
+void printQuestion(const Question& q) {
+  cout << "Question: " << q.prompt << endl;
+  cout << "Answer: " << q.answer << endl; 
+  cout << "Points: " << q.points << endl;
+
 }
 
 int main() {
-  // TODO: make two records with braces, then print both with your helper
+  // Two records with braces, prints both with helper
+  Question a{"Which NRC dorm is based on the movie 'Sleeping Beauty'?", "Diasomnia", 5};
+  printQuestion(a);
+  Question b{"Which student has been held back a year?", "Leona", 10};
+  printQuestion(b);
   return 0;
 }
